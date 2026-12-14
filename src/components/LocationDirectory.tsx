@@ -11,7 +11,7 @@ export default function LocationDirectory() {
           Areas We Cover Across Crawley, Surrey &amp; Sussex ({locationMicrosites.length} Locations)
         </h2>
         <p className="text-slate-400 text-center mb-10 text-sm sm:text-base">
-          Click any town or village below for 24/7 local mobile tyre fitting &amp; roadside call-out (01293 000 000)
+          Click any town or village below for 24/7 local mobile tyre fitting &amp; roadside call-out (01273 115 098)
         </p>
         <div className="space-y-10">
           {regions.map((region) => (

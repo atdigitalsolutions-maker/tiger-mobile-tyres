@@ -16,7 +16,7 @@ export default function LocationMicrosite() {
   useEffect(() => {
     document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Tiger Mobile Tyres`;
     const metaDesc = document.querySelector('meta[name="description"]');
-    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Tiger Mobile Tyres on 01293 000 000.`;
+    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Tiger Mobile Tyres on 01273 115 098.`;
     if (metaDesc) {
       metaDesc.setAttribute("content", descText);
     }
@@ -30,10 +30,10 @@ export default function LocationMicrosite() {
             Tiger <span className="text-orange-400">Mobile Tyres</span>
           </Link>
           <a
-            href="tel:01293 000 000"
+            href="tel:01273 115 098"
             className="bg-orange-600 text-white hover:bg-orange-500 text-white font-bold px-4 py-2 rounded-xl text-sm sm:text-base"
           >
-            Call 24/7: 01293 000 000
+            Call 24/7: 01273 115 098
           </a>
         </div>
       </header>
@@ -54,10 +54,10 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:01293 000 000"
+            href="tel:01273 115 098"
             className="bg-orange-600 text-white hover:bg-orange-500 text-white font-bold px-8 py-4 rounded-xl text-lg"
           >
-            Call Now: 01293 000 000
+            Call Now: 01273 115 098
           </a>
           <Link
             to="/#quote"
@@ -117,7 +117,7 @@ export default function LocationMicrosite() {
       <footer className="border-t border-slate-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
           (c) {new Date().getFullYear()} Tiger Mobile Tyres {" "}
-          tigermobiletyres.co.uk  24/7 Dispatch: 01293 000 000
+          tigermobiletyres.co.uk  24/7 Dispatch: 01273 115 098
         </p>
       </footer>
     </div>

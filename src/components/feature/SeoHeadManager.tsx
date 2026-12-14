@@ -10,7 +10,7 @@ const HOME = {
   title:
     "Tiger Mobile Tyres Crawley | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "Tiger Mobile Tyres provides professional mobile tyre fitting across Crawley, Horley, Horley, Horley and Central Sussex. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 01293 000 000.",
+    "Tiger Mobile Tyres provides professional mobile tyre fitting across Crawley, Horley, Horley, Horley and Central Sussex. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 01273 115 098.",
   keywords:
     "mobile tyre fitting Crawley, Crawley mobile tyres, tyre fitting at home Crawley, emergency tyre fitting Crawley, 24 hour tyre fitting Crawley, mobile tyre fitting Sussex, puncture repair Crawley, mobile tyre fitting Horley, mobile tyre fitting Horley",
 };
@@ -103,7 +103,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Contact Tiger Mobile Tyres | Crawley Mobile Tyre Fitting",
       description:
-        "Contact Tiger Mobile Tyres for mobile tyre fitting in Crawley. Call 01293 000 000 for quotes, bookings and 24/7 emergency service across Central Sussex.",
+        "Contact Tiger Mobile Tyres for mobile tyre fitting in Crawley. Call 01273 115 098 for quotes, bookings and 24/7 emergency service across Central Sussex.",
       keywords:
         "contact Tiger Mobile Tyres, mobile tyre fitting Crawley contact, tyre fitting quote Crawley",
       canonical: `${SITE_URL}/contact`,

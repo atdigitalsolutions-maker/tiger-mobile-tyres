@@ -20,8 +20,8 @@ export default function AreasPage() {
           <Link to="/" className="font-extrabold text-xl">
             Tiger <span className="text-orange-400">Mobile Tyres</span>
           </Link>
-          <a href="tel:01293 000 000" className="bg-orange-600 hover:bg-orange-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
-            Call 24/7: 01293 000 000
+          <a href="tel:01273 115 098" className="bg-orange-600 hover:bg-orange-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
+            Call 24/7: 01273 115 098
           </a>
         </div>
       </header>

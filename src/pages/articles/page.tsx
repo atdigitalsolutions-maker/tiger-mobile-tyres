@@ -134,11 +134,11 @@ export default function ArticlesPage() {
               Book a Fitting
             </Link>
             <a
-              href="tel:01293 000 000"
+              href="tel:01273 115 098"
               className="border-2 border-white text-white font-bold text-sm px-6 py-3 rounded-xl hover:bg-orange-500 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
             >
               <i className="ri-phone-line"></i>
-              01293 000 000
+              01273 115 098
             </a>
           </div>
         </div>

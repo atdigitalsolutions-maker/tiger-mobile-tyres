@@ -20,7 +20,7 @@ export default function BookingForm() {
             {/* Contact details */}
             <div className="flex flex-col gap-5">
               {[
-                { icon: "ri-phone-line", label: "Phone", value: "01293 000 000" },
+                { icon: "ri-phone-line", label: "Phone", value: "01273 115 098" },
                 { icon: "ri-map-pin-2-line", label: "Depot", value: "24/7 Mobile Service  -  Crawley, Surrey & Sussex" },
                 { icon: "ri-time-line", label: "Hours", value: "Open 24 / 7" },
               ].map((item) => (
@@ -48,11 +48,11 @@ export default function BookingForm() {
             </p>
 
             <a
-              href="tel:01293 000 000"
+              href="tel:01273 115 098"
               className="inline-flex items-center justify-center gap-2 bg-orange-600 text-white hover:bg-orange-500 transition-colors text-white font-semibold text-sm px-8 py-4 rounded-xl cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              01293 000 000
+              01273 115 098
             </a>
 
             <p className="text-xs text-gray-400 mt-6">

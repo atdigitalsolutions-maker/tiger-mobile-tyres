@@ -114,11 +114,11 @@ export default function ArticlePage() {
             <p className="text-red-100 text-sm mb-4">We come to your home, office or roadside  -  anywhere in Crawley and Central Sussex.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="tel:01293 000 000"
+                href="tel:01273 115 098"
                 className="bg-white text-orange-600 font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-orange-50 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
               >
                 <i className="ri-phone-line"></i>
-                01293 000 000
+                01273 115 098
               </a>
             </div>
           </div>

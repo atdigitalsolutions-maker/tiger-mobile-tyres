@@ -51,11 +51,11 @@ export default function Coverage() {
               and surrounding towns. Call us to confirm availability and get an instant quote.
             </p>
             <a
-              href="tel:01293 000 000"
+              href="tel:01273 115 098"
               className="inline-flex items-center gap-3 bg-orange-600 text-white hover:bg-orange-500 transition-colors text-white font-semibold px-8 py-4 rounded-xl cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              Call 01293 000 000
+              Call 01273 115 098
             </a>
           </div>
 

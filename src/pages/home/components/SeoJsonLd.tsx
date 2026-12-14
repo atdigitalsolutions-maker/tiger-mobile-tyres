@@ -8,7 +8,7 @@ const schemas = [
     "name": "Tiger Mobile Tyres",
     "description": "Professional mobile tyre fitting across Crawley and Central Sussex. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
     "url": SITE_URL,
-    "telephone": "01293 000 000",
+    "telephone": "01273 115 098",
     "priceRange": "GBP GBP ",
     "currenciesAccepted": "GBP",
     "paymentAccepted": "Cash, Credit Card, Debit Card",
@@ -195,7 +195,7 @@ const schemas = [
         "name": "Do you offer emergency roadside tyre fitting in Crawley?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Crawley and Central Sussex. If you have a blowout or puncture, call 01293 000 000 and we will come to you  -  day or night."
+          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Crawley and Central Sussex. If you have a blowout or puncture, call 01273 115 098 and we will come to you  -  day or night."
         }
       }
     ]

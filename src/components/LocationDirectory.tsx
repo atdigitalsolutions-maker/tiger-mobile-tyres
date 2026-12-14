@@ -8,15 +8,15 @@ export default function LocationDirectory() {
     <section className="bg-slate-950 text-white py-16 px-4 border-t border-slate-800">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-center mb-2">
-          Areas We Cover Across Brighton &amp; Sussex ({locationMicrosites.length} Locations)
+          Areas We Cover Across Crawley, Surrey &amp; Sussex ({locationMicrosites.length} Locations)
         </h2>
         <p className="text-slate-400 text-center mb-10 text-sm sm:text-base">
-          Click any town or village below for 24/7 local mobile tyre fitting &amp; roadside call-out (01273 115 098)
+          Click any town or village below for 24/7 local mobile tyre fitting &amp; roadside call-out (01293 000 000)
         </p>
         <div className="space-y-10">
           {regions.map((region) => (
             <div key={region}>
-              <h3 className="text-lg font-bold text-blue-400 mb-3 border-b border-slate-800 pb-2">
+              <h3 className="text-lg font-bold text-orange-400 mb-3 border-b border-slate-800 pb-2">
                 {region} Mobile Tyre Fitting
               </h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5">

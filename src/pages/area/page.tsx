@@ -8,7 +8,7 @@ export default function AreaPage() {
 
   if (!area) return <NotFound />;
 
-  const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.zippymobiletyres.co.uk";
+  const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.tigermobiletyres.co.uk";
 
   const schema = {
     "@context": "https://schema.org",
@@ -22,7 +22,7 @@ export default function AreaPage() {
       {
         "@type": "AutoRepair",
         "@id": `${SITE_URL}/#localbusiness`,
-        "name": `Zippy Mobile Tyres  -  ${area.name}`,
+        "name": `Tiger Mobile Tyres  -  ${area.name}`,
         "description": area.description,
         "telephone": area.phone,
         "hasMap": "https://www.google.com/maps/place/?q=place_id:0x488841f91f1a10f9:0x5a8ab73cabc54922",
@@ -37,8 +37,8 @@ export default function AreaPage() {
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Brighton & Sussex",
-          "addressLocality": "Brighton",
+          "streetAddress": "Crawley, Surrey & Sussex",
+          "addressLocality": "Crawley",
           "postalCode": "",
           "addressCountry": "GB",
         },
@@ -71,7 +71,7 @@ export default function AreaPage() {
             "@type": "Review",
             "author": { "@type": "Person", "name": "Alistair MacLeod" },
             "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-            "reviewBody": "Had a blowout on the M8 near Brighton Marina at 6 in the morning. Phoned Zippy and they were with me in under an hour. Proper lifesaver, can't thank them enough.",
+            "reviewBody": "Had a blowout on the M8 near Manor Royal at 6 in the morning. Phoned Tiger and they were with me in under an hour. Proper lifesaver, can't thank them enough.",
             "datePublished": "2026-07-26"
           },
           {
@@ -85,7 +85,7 @@ export default function AreaPage() {
             "@type": "Review",
             "author": { "@type": "Person", "name": "Pauline O'Donnell" },
             "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-            "reviewBody": "Third time using Zippy now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in Partick.",
+            "reviewBody": "Third time using Tiger now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in Partick.",
             "datePublished": "2026-05-22"
           }
         ],
@@ -175,7 +175,7 @@ export default function AreaPage() {
           <div className="flex flex-col sm:flex-row gap-3">
             <a
               href={`tel:${area.phone.replace(/\s/g, "")}`}
-              className="inline-flex items-center gap-2 bg-blue-600 text-white hover:bg-blue-500 text-white text-sm font-semibold px-6 py-3 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-2 bg-orange-600 text-white hover:bg-orange-500 text-white text-sm font-semibold px-6 py-3 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
               Call {area.phone}
@@ -197,7 +197,7 @@ export default function AreaPage() {
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-16">
             {/* Main content */}
             <div className="lg:col-span-3">
-              <span className="inline-block text-xs font-semibold tracking-widest uppercase text-blue-400 mb-3">
+              <span className="inline-block text-xs font-semibold tracking-widest uppercase text-orange-400 mb-3">
                 Mobile Tyre Fitting in {area.name}
               </span>
               <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
@@ -217,7 +217,7 @@ export default function AreaPage() {
                     key={s}
                     className="flex items-center gap-3 bg-gray-50 rounded-xl px-4 py-3"
                   >
-                    <div className="w-8 h-8 flex items-center justify-center bg-blue-600 text-white rounded-xl shrink-0">
+                    <div className="w-8 h-8 flex items-center justify-center bg-orange-600 text-white rounded-xl shrink-0">
                       <i className="ri-check-line text-white text-sm"></i>
                     </div>
                     <span className="text-sm text-gray-700">{s}</span>
@@ -290,7 +290,7 @@ export default function AreaPage() {
                 <div className="flex flex-col gap-3">
                   <a
                     href={`tel:${area.phone.replace(/\s/g, "")}`}
-                    className="flex items-center gap-3 bg-blue-600 text-white hover:bg-blue-500 text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
+                    className="flex items-center gap-3 bg-orange-600 text-white hover:bg-orange-500 text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
                   >
                     <i className="ri-phone-line"></i>
                     {area.phone}
@@ -318,7 +318,7 @@ export default function AreaPage() {
                       key={n}
                       className="text-xs text-gray-600 bg-white border border-gray-200 px-3 py-1.5 rounded-md"
                     >
-                      <i className="ri-map-pin-line text-blue-400 mr-1"></i>
+                      <i className="ri-map-pin-line text-orange-400 mr-1"></i>
                       {n}
                     </span>
                   ))}
@@ -330,19 +330,19 @@ export default function AreaPage() {
                 <h3 className="text-base font-bold text-gray-900 mb-2">
                   Population Served
                 </h3>
-                <p className="text-2xl font-bold text-blue-600">{area.population}</p>
+                <p className="text-2xl font-bold text-orange-600">{area.population}</p>
                 <p className="text-xs text-gray-500 mt-1">people across the area</p>
               </div>
 
               {/* Depot */}
               <div className="rounded-xl border border-gray-100 bg-gray-50 p-6">
                 <h3 className="text-base font-bold text-gray-900 mb-3">
-                  Our Brighton Depot
+                  Our Crawley Depot
                 </h3>
                 <div className="flex flex-col gap-3">
                   <div className="flex items-start gap-2 text-sm text-gray-600">
-                    <i className="ri-map-pin-line text-blue-400 mt-0.5"></i>
-                    <span>24/7 Mobile Service  -  Brighton & Sussex</span>
+                    <i className="ri-map-pin-line text-orange-400 mt-0.5"></i>
+                    <span>24/7 Mobile Service  -  Crawley, Surrey & Sussex</span>
                   </div>
                 </div>
               </div>
@@ -374,7 +374,7 @@ export default function AreaPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                 </div>
                 <div className="p-4">
-                  <h3 className="text-base font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
+                  <h3 className="text-base font-bold text-gray-900 group-hover:text-orange-600 transition-colors">
                     {ra.name}
                   </h3>
                   <p className="text-sm text-gray-500 mt-1 line-clamp-2">{ra.excerpt}</p>

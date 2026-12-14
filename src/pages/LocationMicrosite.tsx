@@ -14,9 +14,9 @@ export default function LocationMicrosite() {
     .slice(0, 12);
 
   useEffect(() => {
-    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Zippy Mobile Tyres`;
+    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Tiger Mobile Tyres`;
     const metaDesc = document.querySelector('meta[name="description"]');
-    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Zippy Mobile Tyres on 01273 115 098.`;
+    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Tiger Mobile Tyres on 01293 000 000.`;
     if (metaDesc) {
       metaDesc.setAttribute("content", descText);
     }
@@ -27,24 +27,24 @@ export default function LocationMicrosite() {
       <header className="sticky top-0 z-50 bg-slate-900/95 border-b border-slate-800 px-4 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl tracking-tight">
-            Zippy <span className="text-blue-400">Mobile Tyres</span>
+            Tiger <span className="text-orange-400">Mobile Tyres</span>
           </Link>
           <a
-            href="tel:01273 115 098"
-            className="bg-blue-600 text-white hover:bg-blue-500 text-white font-bold px-4 py-2 rounded-xl text-sm sm:text-base"
+            href="tel:01293 000 000"
+            className="bg-orange-600 text-white hover:bg-orange-500 text-white font-bold px-4 py-2 rounded-xl text-sm sm:text-base"
           >
-            Call 24/7: 01273 115 098
+            Call 24/7: 01293 000 000
           </a>
         </div>
       </header>
 
       <section className="max-w-6xl mx-auto px-4 py-14 sm:py-20 text-center">
-        <span className="inline-block bg-blue-600 text-white/20 text-blue-300 border border-blue-400/30 px-3 py-1 rounded-xl text-xs font-semibold uppercase tracking-wider mb-4">
+        <span className="inline-block bg-orange-600 text-white/20 text-orange-300 border border-orange-400/30 px-3 py-1 rounded-xl text-xs font-semibold uppercase tracking-wider mb-4">
           {location.region}  {location.postcodes}
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold leading-tight mb-4">
           24/7 Mobile Tyre Fitting in{" "}
-          <span className="text-blue-400">{location.name}</span>
+          <span className="text-orange-400">{location.name}</span>
         </h1>
         <p className="text-gray-300 max-w-2xl mx-auto text-base sm:text-lg mb-8">
           Emergency tyre replacement, mobile puncture repairs, and locking wheel
@@ -54,10 +54,10 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:01273 115 098"
-            className="bg-blue-600 text-white hover:bg-blue-500 text-white font-bold px-8 py-4 rounded-xl text-lg"
+            href="tel:01293 000 000"
+            className="bg-orange-600 text-white hover:bg-orange-500 text-white font-bold px-8 py-4 rounded-xl text-lg"
           >
-            Call Now: 01273 115 098
+            Call Now: 01293 000 000
           </a>
           <Link
             to="/#quote"
@@ -116,8 +116,8 @@ export default function LocationMicrosite() {
 
       <footer className="border-t border-slate-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
-          (c) {new Date().getFullYear()} Zippy Mobile Tyres {" "}
-          zippymobiletyres.co.uk  24/7 Dispatch: 01273 115 098
+          (c) {new Date().getFullYear()} Tiger Mobile Tyres {" "}
+          tigermobiletyres.co.uk  24/7 Dispatch: 01293 000 000
         </p>
       </footer>
     </div>

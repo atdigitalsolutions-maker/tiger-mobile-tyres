@@ -21,7 +21,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
           <img
             src={article.image}
             alt={article.title}
-            title={`${article.title} - Zippy Mobile Tyres`}
+            title={`${article.title} - Tiger Mobile Tyres`}
             className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
           />
         </div>
@@ -37,7 +37,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
           </span>
         </div>
         <Link to={`/articles/${article.slug}`}>
-          <h2 className="text-sm font-bold text-gray-900 leading-snug mb-2 group-hover:text-blue-600 transition-colors line-clamp-2">
+          <h2 className="text-sm font-bold text-gray-900 leading-snug mb-2 group-hover:text-orange-600 transition-colors line-clamp-2">
             {article.title}
           </h2>
         </Link>
@@ -50,7 +50,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
           </span>
           <Link
             to={`/articles/${article.slug}`}
-            className="text-xs font-semibold text-blue-600 hover:text-red-700 flex items-center gap-1 whitespace-nowrap cursor-pointer"
+            className="text-xs font-semibold text-orange-600 hover:text-red-700 flex items-center gap-1 whitespace-nowrap cursor-pointer"
           >
             Read more <i className="ri-arrow-right-line"></i>
           </Link>

@@ -1,16 +1,16 @@
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.zippymobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.tigermobiletyres.co.uk";
 
 const articlesListSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "CollectionPage",
-      "name": "Mobile Tyre Fitting Articles &amp; Guides | Zippy Mobile Tyres",
-      "description": "Expert guides, tips, and local tyre fitting information from Zippy Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
+      "name": "Mobile Tyre Fitting Articles &amp; Guides | Tiger Mobile Tyres",
+      "description": "Expert guides, tips, and local tyre fitting information from Tiger Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
       "url": `${SITE_URL}/articles`,
       "publisher": {
         "@type": "Organization",
-        "name": "Zippy Mobile Tyres",
+        "name": "Tiger Mobile Tyres",
         "url": SITE_URL
       }
     },

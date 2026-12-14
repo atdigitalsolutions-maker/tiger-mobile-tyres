@@ -12,7 +12,7 @@ export default function Stats() {
         {stats.map((stat) => (
           <div key={stat.label} className="flex flex-col items-center text-center gap-2">
             <div className="w-10 h-10 flex items-center justify-center">
-              <i className={`${stat.icon} text-blue-400 text-2xl`}></i>
+              <i className={`${stat.icon} text-orange-400 text-2xl`}></i>
             </div>
             <span className="text-4xl md:text-5xl font-extrabold text-white tracking-tight">
               {stat.value}

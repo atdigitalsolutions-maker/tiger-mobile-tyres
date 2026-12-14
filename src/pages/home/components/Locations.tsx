@@ -1,14 +1,14 @@
 import { Link } from "react-router-dom";
 
 const location = {
-  name: "Zippy Mobile Tyres  -  Brighton",
-  address: "Brighton & Sussex",
-  city: "Brighton",
+  name: "Tiger Mobile Tyres  -  Crawley",
+  address: "Crawley, Surrey & Sussex",
+  city: "Crawley",
   postcode: "",
-  phone: "01273 115 098",
+  phone: "01293 000 000",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
   image:
-    "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80",
 };
 
 export default function Locations() {
@@ -17,14 +17,14 @@ export default function Locations() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         {/* Heading */}
         <div className="text-center mb-14">
-          <span className="inline-block text-xs font-semibold tracking-widest uppercase text-blue-400 mb-3">
+          <span className="inline-block text-xs font-semibold tracking-widest uppercase text-orange-400 mb-3">
             Find Us
           </span>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Our Brighton Location
+            Our Crawley Location
           </h2>
           <p className="text-gray-500 text-sm md:text-base max-w-xl mx-auto leading-relaxed">
-            Our fully equipped depot in Brighton, Brighton serving the city and surrounding areas. Visit us or
+            Our fully equipped depot in Crawley, Crawley serving the city and surrounding areas. Visit us or
             we&apos;ll come to you  -  home, office or roadside.
           </p>
         </div>
@@ -42,7 +42,7 @@ export default function Locations() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
               <div className="absolute bottom-4 left-4">
-                <span className="inline-flex items-center gap-1.5 bg-blue-600 text-white text-white text-xs font-semibold px-3 py-1.5 rounded-xl">
+                <span className="inline-flex items-center gap-1.5 bg-orange-600 text-white text-white text-xs font-semibold px-3 py-1.5 rounded-xl">
                   <i className="ri-store-2-line"></i>
                   {location.postcode}
                 </span>
@@ -55,7 +55,7 @@ export default function Locations() {
               <div className="flex flex-col gap-2.5 mb-5">
                 <div className="flex items-start gap-3 text-gray-600 text-sm">
                   <div className="w-5 h-5 flex items-center justify-center mt-0.5">
-                    <i className="ri-map-pin-line text-blue-400"></i>
+                    <i className="ri-map-pin-line text-orange-400"></i>
                   </div>
                   <span>
                     {location.address}
@@ -65,10 +65,10 @@ export default function Locations() {
                 </div>
                 <a
                   href={`tel:${location.phone.replace(/\s/g, "")}`}
-                  className="flex items-center gap-3 text-gray-600 text-sm hover:text-blue-600 transition-colors cursor-pointer"
+                  className="flex items-center gap-3 text-gray-600 text-sm hover:text-orange-600 transition-colors cursor-pointer"
                 >
                   <div className="w-5 h-5 flex items-center justify-center">
-                    <i className="ri-phone-line text-blue-400"></i>
+                    <i className="ri-phone-line text-orange-400"></i>
                   </div>
                   {location.phone}
                 </a>
@@ -78,7 +78,7 @@ export default function Locations() {
                 href={location.mapUrl}
                 target="_blank"
                 rel="noopener noreferrer nofollow"
-                className="inline-flex items-center gap-2 bg-slate-900 hover:bg-blue-600 text-white text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
+                className="inline-flex items-center gap-2 bg-slate-900 hover:bg-orange-600 text-white text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
               >
                 <i className="ri-direction-line"></i>
                 Get Directions
@@ -91,7 +91,7 @@ export default function Locations() {
         <div className="text-center">
           <Link
             to="/locations"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-gray-900 hover:text-blue-600 transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-gray-900 hover:text-orange-600 transition-colors cursor-pointer"
           >
             View full location page with map
             <i className="ri-arrow-right-line"></i>

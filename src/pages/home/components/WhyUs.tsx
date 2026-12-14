@@ -34,16 +34,16 @@ export default function WhyUs() {
         {/* Top */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
           <div>
-            <span className="inline-block bg-blue-50 text-blue-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-xl mb-4">
+            <span className="inline-block bg-orange-50 text-orange-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-xl mb-4">
               Why Choose Us
             </span>
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
               We Make Tyre Fitting
               <br />
-              <span className="text-blue-400">Effortless.</span>
+              <span className="text-orange-400">Effortless.</span>
             </h2>
             <p className="text-gray-500 text-base leading-relaxed max-w-md">
-              Zippy Mobile Tyres was founded with one mission  -  to take the hassle out of
+              Tiger Mobile Tyres was founded with one mission  -  to take the hassle out of
               getting new tyres. No queuing, no waiting rooms, no wasted journeys.
               Just professional fitting at a time and place that suits you.
             </p>
@@ -52,8 +52,8 @@ export default function WhyUs() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             {reasons.map((r) => (
               <div key={r.title} className="bg-white rounded-2xl p-6 flex flex-col gap-3">
-                <div className="w-10 h-10 flex items-center justify-center bg-blue-50 rounded-xl">
-                  <i className={`${r.icon} text-blue-600 text-lg`}></i>
+                <div className="w-10 h-10 flex items-center justify-center bg-orange-50 rounded-xl">
+                  <i className={`${r.icon} text-orange-600 text-lg`}></i>
                 </div>
                 <h4 className="text-sm font-bold text-gray-900">{r.title}</h4>
                 <p className="text-xs text-gray-500 leading-relaxed">{r.desc}</p>

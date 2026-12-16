@@ -1,0 +1,8 @@
+export const recentJobsList = [
+  { area: "Gatwick Airport", locationDetail: "RH6 Long Stay South", tyresFitted: "1x Continental EcoContact 6 (215/55 R17)", vehicle: "Skoda Octavia", responseTime: "35 mins", notes: "Replaced flat tyre in airport car park so returning holidaymakers could drive straight home." },
+  { area: "Manor Royal", locationDetail: "RH10 Fleming Way", tyresFitted: "4x Michelin Agilis 3 (235/65 R16C)", vehicle: "Mercedes-Benz Sprinter", responseTime: "55 mins", notes: "Full commercial fleet van tyre changeover completed at warehouse loading bay." },
+  { area: "M23 Junction 10", locationDetail: "RH10 Crawley", tyresFitted: "1x Pirelli P Zero Run-Flat (255/35 R19)", vehicle: "BMW 430i Gran Coupe", responseTime: "38 mins", notes: "Emergency blowout replacement carried out safely off M23 exit slip road." },
+  { area: "Horsham", locationDetail: "RH12 Albion Way", tyresFitted: "2x Hankook Ventus S1 evo3 (225/45 R18)", vehicle: "Mercedes A200", responseTime: "44 mins", notes: "Mid-range performance tyres fitted and balanced on home driveway." },
+  { area: "Redhill", locationDetail: "RH1 London Road", tyresFitted: "1x BSAU159 Combi-Plug Puncture Repair", vehicle: "Nissan Qashqai", responseTime: "25 mins", notes: "Removed screw from central tread and completed permanent British Standard repair." },
+  { area: "East Grinstead", locationDetail: "RH19 London Road", tyresFitted: "2x Goodyear EfficientGrip Performance 2 (195/65 R15)", vehicle: "Toyota Corolla", responseTime: "42 mins", notes: "Same-day mobile fitting at customer workplace with eco casing disposal." }
+];

@@ -94,7 +94,7 @@ export default function ArticlePage() {
         <div className="bg-slate-950 text-white rounded-xl p-8 text-center mb-12">
           <h2 className="text-2xl font-extrabold mb-2">Need Urgent Mobile Tyre Help in Crawley, Gatwick, Surrey & Sussex?</h2>
           <p className="text-gray-300 text-sm mb-6 max-w-xl mx-auto">
-            Our mobile fitting vans arrive in 45-60 minutes with budget, mid-range, and premium tyres ready to fit on-site.
+            Our mobile fitting vans arrive in 45-60 minutes with car, EV, run-flat, and commercial van tyres ready to fit on-site.
           </p>
           <a href="tel:01273115098" className="inline-block bg-orange-600 hover:bg-orange-500 text-white font-bold px-8 py-3.5 rounded-xl text-base">
             Call Dispatch Now: 01273 115 098

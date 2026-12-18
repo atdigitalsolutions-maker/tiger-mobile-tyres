@@ -91,7 +91,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Our Crawley Depot | Tiger Mobile Tyres",
       description:
-        "Visit Tiger Mobile Tyres at our Crawley depot on 24/7 Mobile Service  -  Crawley, Surrey & Sussex. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Tiger Mobile Tyres at our Crawley depot on 24/7 Mobile Service - Crawley, Surrey & Sussex. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
         "tyre fitting Crawley depot, tyre shop Crawley, Tiger Mobile Tyres location, Crawley tyre centre",
       canonical: `${SITE_URL}/locations`,

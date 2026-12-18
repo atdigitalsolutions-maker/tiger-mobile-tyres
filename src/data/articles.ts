@@ -120,7 +120,7 @@ export const siteArticles: ContentArticle[] = [
     summary: "Choosing the right tyre compound for heavy motorway rain, Surrey Hills frost and cold winter mornings dramatically shortens stopping distances and extends tread life.",
     sections: [
       { heading: "How Temperature & Compound Affect Stopping Distance", body: "Standard summer tyres stiffen in cold conditions, whereas high-silica all-season and winter compounds stay flexible for shorter wet and cold braking." },
-      { heading: "Why All-Season Tyres Are Growing in Popularity", body: "Three-peak mountain snowflake (3PMSF) all-season tyres combine warm-weather stability with deep water-clearing channels—eliminating seasonal swaps." }
+      { heading: "Why All-Season Tyres Are Growing in Popularity", body: "Three-peak mountain snowflake (3PMSF) all-season tyres combine warm-weather stability with deep water-clearing channels - eliminating seasonal swaps." }
     ],
     faqs: [
       { question: "Can I drive on all-season tyres all year round?", answer: "Yes. All-season tyres are engineered to handle both warm summer roads and cold wet winter commutes." }
@@ -154,7 +154,7 @@ export const siteArticles: ContentArticle[] = [
       { heading: "Why Leisure & 4x4 Tyres Need Regular Inspection", body: "Stationary parking, UV exposure, and heavy axle loads stress sidewalls over time. We supply and fit fresh CP-rated camping tyres and heavy-duty 4x4 tyres across Crawley, Gatwick, Horley, Redhill, Reigate, Horsham, East Grinstead and Haywards Heath." }
     ],
     faqs: [
-      { question: "How do I check the age of my tyres?", answer: "Check the 4-digit DOT stamp on the sidewall—for example, 1822 means week 18 of 2022." }
+      { question: "How do I check the age of my tyres?", answer: "Check the 4-digit DOT stamp on the sidewall - for example, 1822 means week 18 of 2022." }
     ]
   },
   {
